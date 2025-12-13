@@ -1,0 +1,16 @@
+Create database Gamers;
+use Gamers;
+
+
+create table tblGamers (
+Gamer_Code Varchar(12)   primary key, 
+Gamer_ID varchar(8)  not null,
+Full_Name varchar(15) not null,
+Age   int(2) not null,
+Years_Registered int(2) null,
+Category int  null,
+Rank int  null,
+Registration_Fee_Paid double not null);
+
+insert into tblGamers (Gamer_Code,Gamer_ID,Full_Name, Age,Years_Registered,Category,Rank,Registration_Fee_Paid) values ('A951116-3', '951116', 'Chigbu Chidi',28,null, 3, null, 250.00);
+insert into tblGamers (Gamer_Code,Gamer_ID,Full_Name, Age,Years_Registered,Category,Rank,Registration_Fee_Paid) values ('P7534-18', '890428', 'Vushaka Chauke', 34, 18,null, 75,250.00);
