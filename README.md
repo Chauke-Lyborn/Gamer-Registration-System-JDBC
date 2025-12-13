@@ -1,4 +1,4 @@
-# SANCGA Gamer Registration System (Java + GUI + Database + JUnit Project)
+# Gamer Registration System (Java + GUI + Database + JUnit Project)
 
 ## Overview
 This project simulates a registration system for the South African National
@@ -61,7 +61,34 @@ The system demonstrates:
 - **Programming Language:** Java  
 - **Framework:** Swing GUI / JUnit Testing  
 - **Database:** MySQL (`gamersdb`)  
-- **IDE:** NetBeans  
+- **IDE:** NetBeans
+- **JDBC Driver:** MySQL Connector/J
+
+---
+
+## Database Setup
+
+1. **Create a Database:**
+   ```sql
+   CREATE DATABASE Gamers;
+   ```
+2. **Use the Database:**
+   ```sql
+   USE Gamers;
+   ```
+3. **Create Tables:**
+
+   - **Gamers Table:**
+     ```sql
+     CREATE TABLE tblGamers (
+        Gamer_Code VARCHAR(12)   Primary Key,
+        Gamer_ID VARCHAR(8)  NOT NULL,
+        Full_Name VARCHAR(25) NOT NULL,
+        Age   INT(2) NOT NULL,
+        Years_Registered INT(2) NULL,
+        Rank INT NULL,
+        Registration_Fee_Paid DOUBLE NOT NULL
+     ); 
 
 ---
 
